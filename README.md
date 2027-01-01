@@ -90,7 +90,7 @@
 
 <p>
 <a href="https://ko-fi.com/motalim"><img src="https://img.shields.io/badge/Ko--fi-motalim-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="ادعم زاجِل على Ko-fi"></a>
-<a href="https://paypal.me/motalimai"><img src="https://img.shields.io/badge/PayPal-motalimai-003087?style=for-the-badge&logo=paypal&logoColor=white" alt="ادعم زاجِل عبر PayPal"></a>
+<a href="https://www.paypal.me/zajilnext"><img src="https://img.shields.io/badge/PayPal-zajilnext-003087?style=for-the-badge&logo=paypal&logoColor=white" alt="ادعم زاجِل عبر PayPal"></a>
 </p>
 
 وتستطيع المساعدة مجانًا:
@@ -207,7 +207,7 @@ Zajil is completely free, with no ads and no paid features, and will stay that w
 
 <p>
 <a href="https://ko-fi.com/motalim"><img src="https://img.shields.io/badge/Ko--fi-motalim-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Support Zajil on Ko-fi"></a>
-<a href="https://paypal.me/motalimai"><img src="https://img.shields.io/badge/PayPal-motalimai-003087?style=for-the-badge&logo=paypal&logoColor=white" alt="Support Zajil with PayPal"></a>
+<a href="https://www.paypal.me/zajilnext"><img src="https://img.shields.io/badge/PayPal-zajilnext-003087?style=for-the-badge&logo=paypal&logoColor=white" alt="Support Zajil with PayPal"></a>
 </p>
 
 You can also help for free:
